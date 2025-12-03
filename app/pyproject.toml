@@ -1,0 +1,24 @@
+[project]
+name = "Exobrain"
+version = "0.0.1"
+requires-python = "==3.12.0"
+dependencies = [
+    "beautifulsoup4==4.12.3",
+    "langchain==0.2.1",
+    "langchain-community==0.2.1",
+    "langchain-postgres==0.0.6",
+    "langfuse==2.33.1",
+    "lxml==5.2.2",
+    "pgvector==0.2.5",
+    "psycopg-binary==3.1.19",
+    "python-dotenv==1.0.1",
+    "sentence-transformers==3.0.0",
+    "transformers==4.41.2",
+    "pypdf==4.2.0",
+    "langchain-google-genai>=1.0.10",
+    "langchain-huggingface>=0.0.3",
+    "psycopg[binary]>=3.1.19",
+]
+
+[tool.uv]
+package = false

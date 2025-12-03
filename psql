@@ -1,0 +1,8 @@
+#! /usr/bin/env bash
+
+# Load the .env file
+set -a
+source .env
+set +a
+
+docker compose exec db psql -U "$POSTGRES_USER" "$POSTGRES_DB"
